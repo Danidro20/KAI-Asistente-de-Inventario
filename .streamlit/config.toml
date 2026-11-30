@@ -1,0 +1,7 @@
+[theme]
+base = "light"                   # Puede ser "light" (claro) o "dark" (oscuro)
+primaryColor = "#d8ac00"        # Color de botones 'primary', sliders y bordes activos (ej. Naranja ferretería)
+backgroundColor = "#f9fafbef"     # Fondo principal de la pantalla
+secondaryBackgroundColor = "#3e77b6" # Fondo de la barra lateral y cajas de texto
+textColor = "#111827"           # Color del texto
+font = "sans serif"             # Tipografía: "sans serif", "serif", o "monospace"
