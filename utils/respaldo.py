@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from datetime import datetime
 import json
+import os
 from pathlib import Path
 import shutil
 import subprocess
@@ -156,12 +157,26 @@ def parsear_salida_rclone_lsf(salida: str) -> list[dict[str, Any]]:
     return elementos
 
 
-def _ejecutar_comando(cmd: list[str], timeout: int = 15) -> subprocess.CompletedProcess[str] | None:
+def _ejecutar_comando(
+    cmd: list[str],
+    timeout: int = 15,
+    env: dict[str, str] | None = None,
+) -> subprocess.CompletedProcess[str] | None:
     """Ejecuta un comando corto devolviendo CompletedProcess o None si el binario no existe."""
     try:
-        return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout, check=False)
+        return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout, env=env, check=False)
     except (FileNotFoundError, subprocess.TimeoutExpired):
         return None
+
+
+def _entorno_rclone() -> dict[str, str]:
+    """Prepara variables de entorno no interactivas para rclone."""
+    env = dict(os.environ)
+    env["RCLONE_ASK_PASSWORD"] = "false"
+    cfg = leer_config_respaldo()
+    if cfg.get("RCLONE_CONFIG_PASS"):
+        env["RCLONE_CONFIG_PASS"] = cfg["RCLONE_CONFIG_PASS"]
+    return env
 
 
 def _remoto_rclone_configurado(remote: str) -> bool:
@@ -169,7 +184,7 @@ def _remoto_rclone_configurado(remote: str) -> bool:
     if not remote or ":" not in remote:
         return False
     prefijo = f"{remote.split(':', 1)[0]}:"
-    res = _ejecutar_comando(["rclone", "listremotes"], timeout=10)
+    res = _ejecutar_comando(["rclone", "listremotes"], timeout=10, env=_entorno_rclone())
     if res is None or res.returncode != 0:
         return False
     remotos = {linea.strip() for linea in res.stdout.splitlines() if linea.strip()}
@@ -243,6 +258,7 @@ def listar_respaldos_nube(remote: str | None = None) -> tuple[list[dict[str, Any
     res = _ejecutar_comando(
         ["rclone", "lsf", destino, "--format", "pst", "--include", "*.dump.gpg"],
         timeout=30,
+        env=_entorno_rclone(),
     )
     if res is None:
         return [], "Tiempo de espera agotado al consultar la nube."

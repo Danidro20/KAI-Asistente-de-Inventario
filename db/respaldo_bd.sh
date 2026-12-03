@@ -118,6 +118,7 @@ set -a
 # shellcheck disable=SC1090
 source "${BACKUP_ENV_FILE}"
 set +a
+export RCLONE_ASK_PASSWORD=false
 
 PGHOST="${PGHOST:-localhost}"
 PGPORT="${PGPORT:-5432}"
