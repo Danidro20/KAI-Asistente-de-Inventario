@@ -1,0 +1,15 @@
+# Entornos Python y caché
+.venv/
+.venv_linux/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Base de datos local y secretos
+.pgdata/
+.streamlit/secrets.toml
+
+# Respaldos, logs y credenciales de respaldo
+backups/
+db/backup.env
+db/.gpg_passphrase

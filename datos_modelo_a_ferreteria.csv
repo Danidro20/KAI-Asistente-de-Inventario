@@ -1,0 +1,321 @@
+sku,nombre_producto,categoria_producto,id_local,nombre_local,mes,num_mes,y_unidades_vendidas,x_precio_unitario_base,x_margen_relativo,x_stock_inicio_mes,x_stock_minimo,x_num_presentaciones,x_num_distribuidores
+PIN-VIN01,Vinilo Tipo 1 Blanco,Pinturas,1,Sede Norte - Principal,2026-01-01,1,5.309,73817.59,0.3654,244.0,40,3,3
+PIN-ESM02,Esmalte Sintético Negro,Pinturas,1,Sede Norte - Principal,2026-01-01,1,3.094,66083.18,0.1535,151.0,15,3,2
+PIN-ROD03,Rodillo Felpa 9 Pulgadas,Pinturas,1,Sede Norte - Principal,2026-01-01,1,21.688,11767.3,0.3832,358.0,40,1,4
+PIN-BRO04,Brocha Cerda Natural 3 Pulg,Pinturas,1,Sede Norte - Principal,2026-01-01,1,47.494,7742.85,0.3064,256.0,40,1,3
+CON-CEM01,Cemento Gris Uso General,Construcción,1,Sede Norte - Principal,2026-01-01,1,264.35,830.29,0.2521,311.0,15,2,2
+CON-EST02,Estuco Plástico Interior,Construcción,1,Sede Norte - Principal,2026-01-01,1,12.451,32257.72,0.3924,347.0,15,3,3
+CON-PEG03,Pegante Cerámico Blanco,Construcción,1,Sede Norte - Principal,2026-01-01,1,335.75,1270.99,0.2707,395.0,40,2,2
+CON-VAR04,Varilla Corrugada 1/2 Pulg,Construcción,1,Sede Norte - Principal,2026-01-01,1,37.178,6481.87,0.3747,184.0,25,2,1
+PLO-TUB01,Tubo PVC Presión 1/2 Pulg,Plomería,1,Sede Norte - Principal,2026-01-01,1,73.993,3212.2,0.2667,272.0,40,2,3
+PLO-SOL02,Soldadura Líquida PVC 1/4,Plomería,1,Sede Norte - Principal,2026-01-01,1,11.177,23511.45,0.3699,325.0,40,1,4
+PLO-GRI03,Grifería Lavaplatos Cromada,Plomería,1,Sede Norte - Principal,2026-01-01,1,2.0,81397.99,0.2162,212.0,40,1,2
+PLO-TEF04,Cinta Teflón Alta Densidad,Plomería,1,Sede Norte - Principal,2026-01-01,1,99.325,3316.44,0.4473,197.0,40,1,4
+HER-MAR01,Martillo Uña Acero Forjado,Herramientas,1,Sede Norte - Principal,2026-01-01,1,5.307,36691.59,0.3658,383.0,15,1,3
+HER-DES02,Juego Destornilladores x6,Herramientas,1,Sede Norte - Principal,2026-01-01,1,3.553,43918.1,0.3385,346.0,40,1,2
+ELE-CAB01,Cable Encauchetado 2x12,Eléctricos,1,Sede Norte - Principal,2026-01-01,1,18.416,6353.05,0.2728,104.0,25,2,2
+ELE-TOM02,Tomacorriente Doble Polo Tierra,Eléctricos,1,Sede Norte - Principal,2026-01-01,1,21.767,12484.63,0.3479,390.0,15,1,3
+PIN-VIN01,Vinilo Tipo 1 Blanco,Pinturas,2,Sede Sur - Bodega,2026-01-01,1,3.173,59370.39,0.2051,142.0,25,3,3
+PIN-ESM02,Esmalte Sintético Negro,Pinturas,2,Sede Sur - Bodega,2026-01-01,1,3.55,68853.8,0.1911,297.0,25,3,2
+PIN-ROD03,Rodillo Felpa 9 Pulgadas,Pinturas,2,Sede Sur - Bodega,2026-01-01,1,14.438,13985.34,0.4715,298.0,25,1,4
+PIN-BRO04,Brocha Cerda Natural 3 Pulg,Pinturas,2,Sede Sur - Bodega,2026-01-01,1,18.498,9973.97,0.4992,301.0,25,1,3
+CON-CEM01,Cemento Gris Uso General,Construcción,2,Sede Sur - Bodega,2026-01-01,1,164.05,806.64,0.2547,193.0,15,2,2
+CON-EST02,Estuco Plástico Interior,Construcción,2,Sede Sur - Bodega,2026-01-01,1,8.473,30235.81,0.3785,220.0,15,3,3
+CON-PEG03,Pegante Cerámico Blanco,Construcción,2,Sede Sur - Bodega,2026-01-01,1,195.331,1342.03,0.2923,340.0,25,2,2
+CON-VAR04,Varilla Corrugada 1/2 Pulg,Construcción,2,Sede Sur - Bodega,2026-01-01,1,35.661,5106.12,0.2113,216.0,25,2,1
+PLO-TUB01,Tubo PVC Presión 1/2 Pulg,Plomería,2,Sede Sur - Bodega,2026-01-01,1,79.505,3216.49,0.2855,145.0,15,2,3
+PLO-SOL02,Soldadura Líquida PVC 1/4,Plomería,2,Sede Sur - Bodega,2026-01-01,1,9.892,21127.37,0.3064,277.0,15,1,4
+PLO-GRI03,Grifería Lavaplatos Cromada,Plomería,2,Sede Sur - Bodega,2026-01-01,1,1.82,80692.0,0.211,225.0,15,1,2
+PLO-TEF04,Cinta Teflón Alta Densidad,Plomería,2,Sede Sur - Bodega,2026-01-01,1,68.804,2992.42,0.3979,263.0,40,1,4
+HER-MAR01,Martillo Uña Acero Forjado,Herramientas,2,Sede Sur - Bodega,2026-01-01,1,3.805,33385.47,0.2701,254.0,40,1,3
+HER-DES02,Juego Destornilladores x6,Herramientas,2,Sede Sur - Bodega,2026-01-01,1,2.08,38897.85,0.2291,172.0,40,1,2
+ELE-CAB01,Cable Encauchetado 2x12,Eléctricos,2,Sede Sur - Bodega,2026-01-01,1,25.426,7545.57,0.3477,150.0,25,2,2
+ELE-TOM02,Tomacorriente Doble Polo Tierra,Eléctricos,2,Sede Sur - Bodega,2026-01-01,1,12.317,15108.72,0.4399,105.0,40,1,3
+PIN-VIN01,Vinilo Tipo 1 Blanco,Pinturas,1,Sede Norte - Principal,2026-02-01,2,5.457,64923.88,0.2473,444.691,40,3,3
+PIN-ESM02,Esmalte Sintético Negro,Pinturas,1,Sede Norte - Principal,2026-02-01,2,3.308,85087.04,0.36,295.906,15,3,2
+PIN-ROD03,Rodillo Felpa 9 Pulgadas,Pinturas,1,Sede Norte - Principal,2026-02-01,2,51.537,10643.98,0.3145,647.312,40,1,4
+PIN-BRO04,Brocha Cerda Natural 3 Pulg,Pinturas,1,Sede Norte - Principal,2026-02-01,2,31.479,9572.88,0.4682,377.506,40,1,3
+CON-CEM01,Cemento Gris Uso General,Construcción,1,Sede Norte - Principal,2026-02-01,2,326.952,919.5,0.3069,384.65,15,2,2
+CON-EST02,Estuco Plástico Interior,Construcción,1,Sede Norte - Principal,2026-02-01,2,26.66,26492.48,0.2975,549.549,15,3,3
+CON-PEG03,Pegante Cerámico Blanco,Construcción,1,Sede Norte - Principal,2026-02-01,2,239.912,1620.54,0.4076,282.25,40,2,2
+CON-VAR04,Varilla Corrugada 1/2 Pulg,Construcción,1,Sede Norte - Principal,2026-02-01,2,89.514,5360.58,0.2215,402.822,25,2,1
+PLO-TUB01,Tubo PVC Presión 1/2 Pulg,Plomería,1,Sede Norte - Principal,2026-02-01,2,70.191,3757.11,0.4036,302.007,40,2,3
+PLO-SOL02,Soldadura Líquida PVC 1/4,Plomería,1,Sede Norte - Principal,2026-02-01,2,12.75,25079.92,0.4004,548.823,40,1,4
+PLO-GRI03,Grifería Lavaplatos Cromada,Plomería,1,Sede Norte - Principal,2026-02-01,2,2.0,88828.7,0.2824,401.0,40,1,2
+PLO-TEF04,Cinta Teflón Alta Densidad,Plomería,1,Sede Norte - Principal,2026-02-01,2,84.742,3705.83,0.5116,496.675,40,1,4
+HER-MAR01,Martillo Uña Acero Forjado,Herramientas,1,Sede Norte - Principal,2026-02-01,2,5.57,42439.6,0.4508,672.693,15,1,3
+HER-DES02,Juego Destornilladores x6,Herramientas,1,Sede Norte - Principal,2026-02-01,2,3.534,46672.79,0.3856,664.447,40,1,2
+ELE-CAB01,Cable Encauchetado 2x12,Eléctricos,1,Sede Norte - Principal,2026-02-01,2,32.854,7869.84,0.3722,443.584,25,2,2
+ELE-TOM02,Tomacorriente Doble Polo Tierra,Eléctricos,1,Sede Norte - Principal,2026-02-01,2,22.613,14107.35,0.4094,723.233,15,1,3
+PIN-VIN01,Vinilo Tipo 1 Blanco,Pinturas,2,Sede Sur - Bodega,2026-02-01,2,3.694,64695.1,0.2654,458.827,25,3,3
+PIN-ESM02,Esmalte Sintético Negro,Pinturas,2,Sede Sur - Bodega,2026-02-01,2,2.532,71133.14,0.2353,520.45,25,3,2
+PIN-ROD03,Rodillo Felpa 9 Pulgadas,Pinturas,2,Sede Sur - Bodega,2026-02-01,2,32.605,11975.71,0.3924,585.562,25,1,4
+PIN-BRO04,Brocha Cerda Natural 3 Pulg,Pinturas,2,Sede Sur - Bodega,2026-02-01,2,32.989,7880.44,0.3638,530.502,25,1,3
+CON-CEM01,Cemento Gris Uso General,Construcción,2,Sede Sur - Bodega,2026-02-01,2,216.707,916.28,0.3111,254.95,15,2,2
+CON-EST02,Estuco Plástico Interior,Construcción,2,Sede Sur - Bodega,2026-02-01,2,15.067,26540.62,0.2876,506.527,15,3,3
+CON-PEG03,Pegante Cerámico Blanco,Construcción,2,Sede Sur - Bodega,2026-02-01,2,158.44,1651.25,0.4092,231.669,25,2,2
+CON-VAR04,Varilla Corrugada 1/2 Pulg,Construcción,2,Sede Sur - Bodega,2026-02-01,2,66.618,5457.93,0.2458,302.339,25,2,1
+PLO-TUB01,Tubo PVC Presión 1/2 Pulg,Plomería,2,Sede Sur - Bodega,2026-02-01,2,84.544,3362.33,0.2911,323.495,15,2,3
+PLO-SOL02,Soldadura Líquida PVC 1/4,Plomería,2,Sede Sur - Bodega,2026-02-01,2,15.047,20335.02,0.2952,460.108,15,1,4
+PLO-GRI03,Grifería Lavaplatos Cromada,Plomería,2,Sede Sur - Bodega,2026-02-01,2,2.0,81403.6,0.266,307.18,15,1,2
+PLO-TEF04,Cinta Teflón Alta Densidad,Plomería,2,Sede Sur - Bodega,2026-02-01,2,115.548,3472.15,0.4951,407.196,40,1,4
+HER-MAR01,Martillo Uña Acero Forjado,Herramientas,2,Sede Sur - Bodega,2026-02-01,2,3.336,38285.94,0.3664,438.195,40,1,3
+HER-DES02,Juego Destornilladores x6,Herramientas,2,Sede Sur - Bodega,2026-02-01,2,2.0,48705.67,0.397,385.92,40,1,2
+ELE-CAB01,Cable Encauchetado 2x12,Eléctricos,2,Sede Sur - Bodega,2026-02-01,2,25.117,7507.63,0.3849,223.574,25,2,2
+ELE-TOM02,Tomacorriente Doble Polo Tierra,Eléctricos,2,Sede Sur - Bodega,2026-02-01,2,11.041,14080.32,0.4196,277.683,40,1,3
+PIN-VIN01,Vinilo Tipo 1 Blanco,Pinturas,1,Sede Norte - Principal,2026-03-01,3,5.277,65676.49,0.2422,840.234,40,3,3
+PIN-ESM02,Esmalte Sintético Negro,Pinturas,1,Sede Norte - Principal,2026-03-01,3,5.066,65130.6,0.15,662.598,15,3,2
+PIN-ROD03,Rodillo Felpa 9 Pulgadas,Pinturas,1,Sede Norte - Principal,2026-03-01,3,30.044,13237.76,0.4276,729.775,40,1,4
+PIN-BRO04,Brocha Cerda Natural 3 Pulg,Pinturas,1,Sede Norte - Principal,2026-03-01,3,43.891,8129.09,0.3475,533.027,40,1,3
+CON-CEM01,Cemento Gris Uso General,Construcción,1,Sede Norte - Principal,2026-03-01,3,403.493,856.93,0.2839,474.698,15,2,2
+CON-EST02,Estuco Plástico Interior,Construcción,1,Sede Norte - Principal,2026-03-01,3,25.374,27892.9,0.3052,896.889,15,3,3
+CON-PEG03,Pegante Cerámico Blanco,Construcción,1,Sede Norte - Principal,2026-03-01,3,145.637,1625.11,0.4152,171.338,40,2,2
+CON-VAR04,Varilla Corrugada 1/2 Pulg,Construcción,1,Sede Norte - Principal,2026-03-01,3,95.126,5034.18,0.1592,535.308,25,2,1
+PLO-TUB01,Tubo PVC Presión 1/2 Pulg,Plomería,1,Sede Norte - Principal,2026-03-01,3,130.459,4086.07,0.4168,430.816,40,2,3
+PLO-SOL02,Soldadura Líquida PVC 1/4,Plomería,1,Sede Norte - Principal,2026-03-01,3,18.776,20869.19,0.2956,727.073,40,1,4
+PLO-GRI03,Grifería Lavaplatos Cromada,Plomería,1,Sede Norte - Principal,2026-03-01,3,2.0,99993.46,0.4002,751.0,40,1,2
+PLO-TEF04,Cinta Teflón Alta Densidad,Plomería,1,Sede Norte - Principal,2026-03-01,3,97.942,3907.09,0.5448,650.933,40,1,4
+HER-MAR01,Martillo Uña Acero Forjado,Herramientas,1,Sede Norte - Principal,2026-03-01,3,4.595,39902.77,0.3928,809.123,15,1,3
+HER-DES02,Juego Destornilladores x6,Herramientas,1,Sede Norte - Principal,2026-03-01,3,5.239,38473.8,0.2713,985.913,40,1,2
+ELE-CAB01,Cable Encauchetado 2x12,Eléctricos,1,Sede Norte - Principal,2026-03-01,3,36.967,6920.59,0.2891,627.73,25,2,2
+ELE-TOM02,Tomacorriente Doble Polo Tierra,Eléctricos,1,Sede Norte - Principal,2026-03-01,3,29.564,13736.54,0.4067,1048.62,15,1,3
+PIN-VIN01,Vinilo Tipo 1 Blanco,Pinturas,2,Sede Sur - Bodega,2026-03-01,3,3.401,67849.55,0.3202,565.133,25,3,3
+PIN-ESM02,Esmalte Sintético Negro,Pinturas,2,Sede Sur - Bodega,2026-03-01,3,3.006,79401.99,0.3065,629.918,25,3,2
+PIN-ROD03,Rodillo Felpa 9 Pulgadas,Pinturas,2,Sede Sur - Bodega,2026-03-01,3,24.732,12030.76,0.3873,892.957,25,1,4
+PIN-BRO04,Brocha Cerda Natural 3 Pulg,Pinturas,2,Sede Sur - Bodega,2026-03-01,3,26.996,10268.67,0.5121,580.513,25,1,3
+CON-CEM01,Cemento Gris Uso General,Construcción,2,Sede Sur - Bodega,2026-03-01,3,221.207,1010.14,0.4072,260.243,15,2,2
+CON-EST02,Estuco Plástico Interior,Construcción,2,Sede Sur - Bodega,2026-03-01,3,13.64,30173.65,0.3726,741.46,15,3,3
+CON-PEG03,Pegante Cerámico Blanco,Construcción,2,Sede Sur - Bodega,2026-03-01,3,207.034,1624.5,0.4365,311.229,25,2,2
+CON-VAR04,Varilla Corrugada 1/2 Pulg,Construcción,2,Sede Sur - Bodega,2026-03-01,3,64.164,5347.97,0.2356,390.721,25,2,1
+PLO-TUB01,Tubo PVC Presión 1/2 Pulg,Plomería,2,Sede Sur - Bodega,2026-03-01,3,63.217,3143.95,0.2407,476.951,15,2,3
+PLO-SOL02,Soldadura Líquida PVC 1/4,Plomería,2,Sede Sur - Bodega,2026-03-01,3,13.622,19773.27,0.2426,710.061,15,1,4
+PLO-GRI03,Grifería Lavaplatos Cromada,Plomería,2,Sede Sur - Bodega,2026-03-01,3,2.0,98229.86,0.3631,641.18,15,1,2
+PLO-TEF04,Cinta Teflón Alta Densidad,Plomería,2,Sede Sur - Bodega,2026-03-01,3,86.051,3002.69,0.4065,383.648,40,1,4
+HER-MAR01,Martillo Uña Acero Forjado,Herramientas,2,Sede Sur - Bodega,2026-03-01,3,5.352,33119.63,0.2699,781.859,40,1,3
+HER-DES02,Juego Destornilladores x6,Herramientas,2,Sede Sur - Bodega,2026-03-01,3,3.016,43586.75,0.3392,689.92,40,1,2
+ELE-CAB01,Cable Encauchetado 2x12,Eléctricos,2,Sede Sur - Bodega,2026-03-01,3,31.145,7987.8,0.384,293.457,25,2,2
+ELE-TOM02,Tomacorriente Doble Polo Tierra,Eléctricos,2,Sede Sur - Bodega,2026-03-01,3,17.061,12476.76,0.3454,575.642,40,1,3
+PIN-VIN01,Vinilo Tipo 1 Blanco,Pinturas,1,Sede Norte - Principal,2026-04-01,4,7.876,70165.96,0.3308,1239.957,40,3,3
+PIN-ESM02,Esmalte Sintético Negro,Pinturas,1,Sede Norte - Principal,2026-04-01,4,5.712,79911.87,0.3232,790.532,15,3,2
+PIN-ROD03,Rodillo Felpa 9 Pulgadas,Pinturas,1,Sede Norte - Principal,2026-04-01,4,36.488,13820.68,0.4551,964.731,40,1,4
+PIN-BRO04,Brocha Cerda Natural 3 Pulg,Pinturas,1,Sede Norte - Principal,2026-04-01,4,44.973,7727.71,0.3134,628.136,40,1,3
+CON-CEM01,Cemento Gris Uso General,Construcción,1,Sede Norte - Principal,2026-04-01,4,335.924,804.22,0.2515,395.205,15,2,2
+CON-EST02,Estuco Plástico Interior,Construcción,1,Sede Norte - Principal,2026-04-01,4,31.305,27202.58,0.3008,1260.515,15,3,3
+CON-PEG03,Pegante Cerámico Blanco,Construcción,1,Sede Norte - Principal,2026-04-01,4,212.246,1503.11,0.3497,249.701,40,2,2
+CON-VAR04,Varilla Corrugada 1/2 Pulg,Construcción,1,Sede Norte - Principal,2026-04-01,4,71.576,6749.66,0.3929,685.182,25,2,1
+PLO-TUB01,Tubo PVC Presión 1/2 Pulg,Plomería,1,Sede Norte - Principal,2026-04-01,4,95.946,3319.36,0.3306,601.357,40,2,3
+PLO-SOL02,Soldadura Líquida PVC 1/4,Plomería,1,Sede Norte - Principal,2026-04-01,4,18.124,21828.15,0.3268,1095.297,40,1,4
+PLO-GRI03,Grifería Lavaplatos Cromada,Plomería,1,Sede Norte - Principal,2026-04-01,4,2.272,79327.97,0.2391,907.0,40,1,2
+PLO-TEF04,Cinta Teflón Alta Densidad,Plomería,1,Sede Norte - Principal,2026-04-01,4,101.784,3458.82,0.4918,687.991,40,1,4
+HER-MAR01,Martillo Uña Acero Forjado,Herramientas,1,Sede Norte - Principal,2026-04-01,4,6.373,39113.38,0.409,1063.528,15,1,3
+HER-DES02,Juego Destornilladores x6,Herramientas,1,Sede Norte - Principal,2026-04-01,4,5.462,49555.52,0.4353,1359.674,40,1,2
+ELE-CAB01,Cable Encauchetado 2x12,Eléctricos,1,Sede Norte - Principal,2026-04-01,4,38.544,7736.24,0.3952,947.763,25,2,2
+ELE-TOM02,Tomacorriente Doble Polo Tierra,Eléctricos,1,Sede Norte - Principal,2026-04-01,4,19.347,12969.1,0.3696,1315.056,15,1,3
+PIN-VIN01,Vinilo Tipo 1 Blanco,Pinturas,2,Sede Sur - Bodega,2026-04-01,4,4.557,62949.71,0.2245,651.732,25,3,3
+PIN-ESM02,Esmalte Sintético Negro,Pinturas,2,Sede Sur - Bodega,2026-04-01,4,4.253,74801.0,0.2762,735.912,25,3,2
+PIN-ROD03,Rodillo Felpa 9 Pulgadas,Pinturas,2,Sede Sur - Bodega,2026-04-01,4,22.114,12039.82,0.401,1021.225,25,1,4
+PIN-BRO04,Brocha Cerda Natural 3 Pulg,Pinturas,2,Sede Sur - Bodega,2026-04-01,4,22.717,10054.42,0.4789,665.517,25,1,3
+CON-CEM01,Cemento Gris Uso General,Construcción,2,Sede Sur - Bodega,2026-04-01,4,282.231,879.59,0.3184,332.036,15,2,2
+CON-EST02,Estuco Plástico Interior,Construcción,2,Sede Sur - Bodega,2026-04-01,4,22.276,25315.81,0.2625,924.82,15,3,3
+CON-PEG03,Pegante Cerámico Blanco,Construcción,2,Sede Sur - Bodega,2026-04-01,4,249.408,1480.79,0.3658,358.195,25,2,2
+CON-VAR04,Varilla Corrugada 1/2 Pulg,Construcción,2,Sede Sur - Bodega,2026-04-01,4,55.957,5285.56,0.2401,433.557,25,2,1
+PLO-TUB01,Tubo PVC Presión 1/2 Pulg,Plomería,2,Sede Sur - Bodega,2026-04-01,4,53.705,3367.9,0.3349,543.734,15,2,3
+PLO-SOL02,Soldadura Líquida PVC 1/4,Plomería,2,Sede Sur - Bodega,2026-04-01,4,14.016,21325.85,0.2945,806.439,15,1,4
+PLO-GRI03,Grifería Lavaplatos Cromada,Plomería,2,Sede Sur - Bodega,2026-04-01,4,2.282,85318.12,0.2924,940.18,15,1,2
+PLO-TEF04,Cinta Teflón Alta Densidad,Plomería,2,Sede Sur - Bodega,2026-04-01,4,94.268,3268.98,0.4375,531.597,40,1,4
+HER-MAR01,Martillo Uña Acero Forjado,Herramientas,2,Sede Sur - Bodega,2026-04-01,4,4.332,36172.34,0.3361,943.507,40,1,3
+HER-DES02,Juego Destornilladores x6,Herramientas,2,Sede Sur - Bodega,2026-04-01,4,2.968,45072.34,0.3744,844.904,40,1,2
+ELE-CAB01,Cable Encauchetado 2x12,Eléctricos,2,Sede Sur - Bodega,2026-04-01,4,31.028,6231.94,0.2398,486.312,25,2,2
+ELE-TOM02,Tomacorriente Doble Polo Tierra,Eléctricos,2,Sede Sur - Bodega,2026-04-01,4,19.028,13887.34,0.4109,843.581,40,1,3
+PIN-VIN01,Vinilo Tipo 1 Blanco,Pinturas,1,Sede Norte - Principal,2026-05-01,5,6.155,76762.39,0.3582,1441.081,40,3,3
+PIN-ESM02,Esmalte Sintético Negro,Pinturas,1,Sede Norte - Principal,2026-05-01,5,4.25,81497.55,0.3335,902.82,15,3,2
+PIN-ROD03,Rodillo Felpa 9 Pulgadas,Pinturas,1,Sede Norte - Principal,2026-05-01,5,28.645,13607.25,0.462,1069.243,40,1,4
+PIN-BRO04,Brocha Cerda Natural 3 Pulg,Pinturas,1,Sede Norte - Principal,2026-05-01,5,38.096,9062.28,0.4327,895.163,40,1,3
+CON-CEM01,Cemento Gris Uso General,Construcción,1,Sede Norte - Principal,2026-05-01,5,239.939,963.58,0.3597,282.281,15,2,2
+CON-EST02,Estuco Plástico Interior,Construcción,1,Sede Norte - Principal,2026-05-01,5,14.254,28523.26,0.3481,1567.21,15,3,3
+CON-PEG03,Pegante Cerámico Blanco,Construcción,1,Sede Norte - Principal,2026-05-01,5,218.837,1468.95,0.3323,257.455,40,2,2
+CON-VAR04,Varilla Corrugada 1/2 Pulg,Construcción,1,Sede Norte - Principal,2026-05-01,5,87.544,5607.78,0.29,912.606,25,2,1
+PLO-TUB01,Tubo PVC Presión 1/2 Pulg,Plomería,1,Sede Norte - Principal,2026-05-01,5,109.395,3636.14,0.3475,802.411,40,2,3
+PLO-SOL02,Soldadura Líquida PVC 1/4,Plomería,1,Sede Norte - Principal,2026-05-01,5,17.047,23610.05,0.4088,1254.173,40,1,4
+PLO-GRI03,Grifería Lavaplatos Cromada,Plomería,1,Sede Norte - Principal,2026-05-01,5,3.008,102398.73,0.4022,1247.728,40,1,2
+PLO-TEF04,Cinta Teflón Alta Densidad,Plomería,1,Sede Norte - Principal,2026-05-01,5,98.816,3733.37,0.5094,756.207,40,1,4
+HER-MAR01,Martillo Uña Acero Forjado,Herramientas,1,Sede Norte - Principal,2026-05-01,5,5.186,37474.24,0.3723,1378.155,15,1,3
+HER-DES02,Juego Destornilladores x6,Herramientas,1,Sede Norte - Principal,2026-05-01,5,4.744,42691.24,0.3228,1639.212,40,1,2
+ELE-CAB01,Cable Encauchetado 2x12,Eléctricos,1,Sede Norte - Principal,2026-05-01,5,45.532,7386.26,0.3498,1055.219,25,2,2
+ELE-TOM02,Tomacorriente Doble Polo Tierra,Eléctricos,1,Sede Norte - Principal,2026-05-01,5,26.133,13763.79,0.3949,1693.709,15,1,3
+PIN-VIN01,Vinilo Tipo 1 Blanco,Pinturas,2,Sede Sur - Bodega,2026-05-01,5,3.947,60911.8,0.2072,918.175,25,3,3
+PIN-ESM02,Esmalte Sintético Negro,Pinturas,2,Sede Sur - Bodega,2026-05-01,5,5.063,85702.96,0.3724,1063.659,25,3,2
+PIN-ROD03,Rodillo Felpa 9 Pulgadas,Pinturas,2,Sede Sur - Bodega,2026-05-01,5,46.069,13770.87,0.4717,1345.111,25,1,4
+PIN-BRO04,Brocha Cerda Natural 3 Pulg,Pinturas,2,Sede Sur - Bodega,2026-05-01,5,34.05,8555.03,0.3774,737.8,25,1,3
+CON-CEM01,Cemento Gris Uso General,Construcción,2,Sede Sur - Bodega,2026-05-01,5,202.134,889.87,0.2799,237.805,15,2,2
+CON-EST02,Estuco Plástico Interior,Construcción,2,Sede Sur - Bodega,2026-05-01,5,13.742,26145.37,0.2761,1104.544,15,3,3
+CON-PEG03,Pegante Cerámico Blanco,Construcción,2,Sede Sur - Bodega,2026-05-01,5,201.269,1449.29,0.3488,236.787,25,2,2
+CON-VAR04,Varilla Corrugada 1/2 Pulg,Construcción,2,Sede Sur - Bodega,2026-05-01,5,76.315,5038.18,0.1756,628.6,25,2,1
+PLO-TUB01,Tubo PVC Presión 1/2 Pulg,Plomería,2,Sede Sur - Bodega,2026-05-01,5,200.201,3220.56,0.2907,829.029,15,2,3
+PLO-SOL02,Soldadura Líquida PVC 1/4,Plomería,2,Sede Sur - Bodega,2026-05-01,5,14.468,20085.38,0.2551,1074.423,15,1,4
+PLO-GRI03,Grifería Lavaplatos Cromada,Plomería,2,Sede Sur - Bodega,2026-05-01,5,2.0,79208.77,0.219,1068.898,15,1,2
+PLO-TEF04,Cinta Teflón Alta Densidad,Plomería,2,Sede Sur - Bodega,2026-05-01,5,90.16,3525.61,0.4919,639.329,40,1,4
+HER-MAR01,Martillo Uña Acero Forjado,Herramientas,2,Sede Sur - Bodega,2026-05-01,5,4.188,33173.17,0.2949,1170.175,40,1,3
+HER-DES02,Juego Destornilladores x6,Herramientas,2,Sede Sur - Bodega,2026-05-01,5,3.52,37735.1,0.2526,1031.936,40,1,2
+ELE-CAB01,Cable Encauchetado 2x12,Eléctricos,2,Sede Sur - Bodega,2026-05-01,5,45.195,6178.53,0.2404,713.284,25,2,2
+ELE-TOM02,Tomacorriente Doble Polo Tierra,Eléctricos,2,Sede Sur - Bodega,2026-05-01,5,16.099,12198.11,0.3196,1120.553,40,1,3
+PIN-VIN01,Vinilo Tipo 1 Blanco,Pinturas,1,Sede Norte - Principal,2026-06-01,6,8.097,62760.71,0.2216,1562.926,40,3,3
+PIN-ESM02,Esmalte Sintético Negro,Pinturas,1,Sede Norte - Principal,2026-06-01,6,5.886,69273.64,0.2334,1210.57,15,3,2
+PIN-ROD03,Rodillo Felpa 9 Pulgadas,Pinturas,1,Sede Norte - Principal,2026-06-01,6,27.955,10945.66,0.3308,1140.598,40,1,4
+PIN-BRO04,Brocha Cerda Natural 3 Pulg,Pinturas,1,Sede Norte - Principal,2026-06-01,6,71.534,8572.91,0.4051,1218.067,40,1,3
+CON-CEM01,Cemento Gris Uso General,Construcción,1,Sede Norte - Principal,2026-06-01,6,279.941,818.77,0.2352,329.342,15,2,2
+CON-EST02,Estuco Plástico Interior,Construcción,1,Sede Norte - Principal,2026-06-01,6,12.982,32334.28,0.4,1743.956,15,3,3
+CON-PEG03,Pegante Cerámico Blanco,Construcción,1,Sede Norte - Principal,2026-06-01,6,289.568,1444.53,0.3216,415.618,40,2,2
+CON-VAR04,Varilla Corrugada 1/2 Pulg,Construcción,1,Sede Norte - Principal,2026-06-01,6,106.238,6136.26,0.3448,1096.062,25,2,1
+PLO-TUB01,Tubo PVC Presión 1/2 Pulg,Plomería,1,Sede Norte - Principal,2026-06-01,6,91.406,4123.15,0.441,1060.016,40,2,3
+PLO-SOL02,Soldadura Líquida PVC 1/4,Plomería,1,Sede Norte - Principal,2026-06-01,6,14.328,22505.01,0.3673,1371.126,40,1,4
+PLO-GRI03,Grifería Lavaplatos Cromada,Plomería,1,Sede Norte - Principal,2026-06-01,6,3.545,101100.87,0.4012,1551.72,40,1,2
+PLO-TEF04,Cinta Teflón Alta Densidad,Plomería,1,Sede Norte - Principal,2026-06-01,6,148.456,3935.13,0.5456,810.391,40,1,4
+HER-MAR01,Martillo Uña Acero Forjado,Herramientas,1,Sede Norte - Principal,2026-06-01,6,7.73,31971.32,0.2694,1636.969,15,1,3
+HER-DES02,Juego Destornilladores x6,Herramientas,1,Sede Norte - Principal,2026-06-01,6,5.766,42538.7,0.3298,1809.468,40,1,2
+ELE-CAB01,Cable Encauchetado 2x12,Eléctricos,1,Sede Norte - Principal,2026-06-01,6,90.54,6761.78,0.2864,1338.687,25,2,2
+ELE-TOM02,Tomacorriente Doble Polo Tierra,Eléctricos,1,Sede Norte - Principal,2026-06-01,6,29.056,12345.51,0.3607,2000.576,15,1,3
+PIN-VIN01,Vinilo Tipo 1 Blanco,Pinturas,2,Sede Sur - Bodega,2026-06-01,6,4.122,58849.09,0.1846,1155.228,25,3,3
+PIN-ESM02,Esmalte Sintético Negro,Pinturas,2,Sede Sur - Bodega,2026-06-01,6,5.764,66313.14,0.1708,1167.596,25,3,2
+PIN-ROD03,Rodillo Felpa 9 Pulgadas,Pinturas,2,Sede Sur - Bodega,2026-06-01,6,35.468,12255.6,0.4005,1565.042,25,1,4
+PIN-BRO04,Brocha Cerda Natural 3 Pulg,Pinturas,2,Sede Sur - Bodega,2026-06-01,6,35.493,9243.62,0.4437,856.75,25,1,3
+CON-CEM01,Cemento Gris Uso General,Construcción,2,Sede Sur - Bodega,2026-06-01,6,309.12,784.12,0.1808,363.671,15,2,2
+CON-EST02,Estuco Plástico Interior,Construcción,2,Sede Sur - Bodega,2026-06-01,6,15.858,30485.52,0.3615,1406.802,15,3,3
+CON-PEG03,Pegante Cerámico Blanco,Construcción,2,Sede Sur - Bodega,2026-06-01,6,152.57,1601.9,0.4188,302.518,25,2,2
+CON-VAR04,Varilla Corrugada 1/2 Pulg,Construcción,2,Sede Sur - Bodega,2026-06-01,6,72.169,5084.79,0.1804,887.285,25,2,1
+PLO-TUB01,Tubo PVC Presión 1/2 Pulg,Plomería,2,Sede Sur - Bodega,2026-06-01,6,104.452,3673.38,0.3531,757.828,15,2,3
+PLO-SOL02,Soldadura Líquida PVC 1/4,Plomería,2,Sede Sur - Bodega,2026-06-01,6,13.567,21829.81,0.3165,1394.955,15,1,4
+PLO-GRI03,Grifería Lavaplatos Cromada,Plomería,2,Sede Sur - Bodega,2026-06-01,6,2.0,101078.07,0.4093,1232.898,15,1,2
+PLO-TEF04,Cinta Teflón Alta Densidad,Plomería,2,Sede Sur - Bodega,2026-06-01,6,93.397,3706.1,0.5205,650.169,40,1,4
+HER-MAR01,Martillo Uña Acero Forjado,Herramientas,2,Sede Sur - Bodega,2026-06-01,6,4.786,34949.72,0.3111,1263.987,40,1,3
+HER-DES02,Juego Destornilladores x6,Herramientas,2,Sede Sur - Bodega,2026-06-01,6,4.129,45529.39,0.3767,1347.416,40,1,2
+ELE-CAB01,Cable Encauchetado 2x12,Eléctricos,2,Sede Sur - Bodega,2026-06-01,6,27.619,8009.36,0.3993,754.089,25,2,2
+ELE-TOM02,Tomacorriente Doble Polo Tierra,Eléctricos,2,Sede Sur - Bodega,2026-06-01,6,23.677,15013.39,0.4327,1353.454,40,1,3
+PIN-VIN01,Vinilo Tipo 1 Blanco,Pinturas,1,Sede Norte - Principal,2026-07-01,7,6.885,66395.68,0.2633,1785.829,40,3,3
+PIN-ESM02,Esmalte Sintético Negro,Pinturas,1,Sede Norte - Principal,2026-07-01,7,5.043,71355.83,0.2594,1393.684,15,3,2
+PIN-ROD03,Rodillo Felpa 9 Pulgadas,Pinturas,1,Sede Norte - Principal,2026-07-01,7,31.106,12229.15,0.3924,1528.643,40,1,4
+PIN-BRO04,Brocha Cerda Natural 3 Pulg,Pinturas,1,Sede Norte - Principal,2026-07-01,7,66.664,7891.41,0.3454,1497.533,40,1,3
+CON-CEM01,Cemento Gris Uso General,Construcción,1,Sede Norte - Principal,2026-07-01,7,383.691,871.39,0.282,451.401,15,2,2
+CON-EST02,Estuco Plástico Interior,Construcción,1,Sede Norte - Principal,2026-07-01,7,40.063,25734.31,0.2782,1901.974,15,3,3
+CON-PEG03,Pegante Cerámico Blanco,Construcción,1,Sede Norte - Principal,2026-07-01,7,339.251,1384.8,0.3382,475.05,40,2,2
+CON-VAR04,Varilla Corrugada 1/2 Pulg,Construcción,1,Sede Norte - Principal,2026-07-01,7,77.129,5287.4,0.205,1311.824,25,2,1
+PLO-TUB01,Tubo PVC Presión 1/2 Pulg,Plomería,1,Sede Norte - Principal,2026-07-01,7,114.244,3639.93,0.3634,1137.61,40,2,3
+PLO-SOL02,Soldadura Líquida PVC 1/4,Plomería,1,Sede Norte - Principal,2026-07-01,7,21.578,19554.8,0.2354,1538.798,40,1,4
+PLO-GRI03,Grifería Lavaplatos Cromada,Plomería,1,Sede Norte - Principal,2026-07-01,7,2.233,100542.64,0.3757,1923.175,40,1,2
+PLO-TEF04,Cinta Teflón Alta Densidad,Plomería,1,Sede Norte - Principal,2026-07-01,7,137.968,3247.74,0.4359,878.935,40,1,4
+HER-MAR01,Martillo Uña Acero Forjado,Herramientas,1,Sede Norte - Principal,2026-07-01,7,3.715,33894.03,0.2815,1751.239,15,1,3
+HER-DES02,Juego Destornilladores x6,Herramientas,1,Sede Norte - Principal,2026-07-01,7,4.928,41991.08,0.2995,2166.702,40,1,2
+ELE-CAB01,Cable Encauchetado 2x12,Eléctricos,1,Sede Norte - Principal,2026-07-01,7,59.181,8017.84,0.3871,1431.147,25,2,2
+ELE-TOM02,Tomacorriente Doble Polo Tierra,Eléctricos,1,Sede Norte - Principal,2026-07-01,7,28.9,14864.9,0.4397,2297.52,15,1,3
+PIN-VIN01,Vinilo Tipo 1 Blanco,Pinturas,2,Sede Sur - Bodega,2026-07-01,7,4.587,73155.42,0.3618,1398.106,25,3,3
+PIN-ESM02,Esmalte Sintético Negro,Pinturas,2,Sede Sur - Bodega,2026-07-01,7,3.074,83249.65,0.3341,1284.832,25,3,2
+PIN-ROD03,Rodillo Felpa 9 Pulgadas,Pinturas,2,Sede Sur - Bodega,2026-07-01,7,34.041,11701.39,0.3531,1611.574,25,1,4
+PIN-BRO04,Brocha Cerda Natural 3 Pulg,Pinturas,2,Sede Sur - Bodega,2026-07-01,7,35.427,9107.96,0.4163,1072.257,25,1,3
+CON-CEM01,Cemento Gris Uso General,Construcción,2,Sede Sur - Bodega,2026-07-01,7,288.618,890.89,0.2783,339.551,15,2,2
+CON-EST02,Estuco Plástico Interior,Construcción,2,Sede Sur - Bodega,2026-07-01,7,11.637,32238.3,0.4018,1498.944,15,3,3
+CON-PEG03,Pegante Cerámico Blanco,Construcción,2,Sede Sur - Bodega,2026-07-01,7,151.381,1540.55,0.4047,310.948,25,2,2
+CON-VAR04,Varilla Corrugada 1/2 Pulg,Construcción,2,Sede Sur - Bodega,2026-07-01,7,67.983,6557.62,0.3511,907.116,25,2,1
+PLO-TUB01,Tubo PVC Presión 1/2 Pulg,Plomería,2,Sede Sur - Bodega,2026-07-01,7,116.023,3200.49,0.2665,935.376,15,2,3
+PLO-SOL02,Soldadura Líquida PVC 1/4,Plomería,2,Sede Sur - Bodega,2026-07-01,7,9.723,21642.96,0.3422,1645.388,15,1,4
+PLO-GRI03,Grifería Lavaplatos Cromada,Plomería,2,Sede Sur - Bodega,2026-07-01,7,2.528,90658.28,0.3345,1425.898,15,1,2
+PLO-TEF04,Cinta Teflón Alta Densidad,Plomería,2,Sede Sur - Bodega,2026-07-01,7,104.962,3689.52,0.5061,658.772,40,1,4
+HER-MAR01,Martillo Uña Acero Forjado,Herramientas,2,Sede Sur - Bodega,2026-07-01,7,6.214,33126.74,0.2794,1596.201,40,1,3
+HER-DES02,Juego Destornilladores x6,Herramientas,2,Sede Sur - Bodega,2026-07-01,7,5.007,41019.64,0.2656,1530.287,40,1,2
+ELE-CAB01,Cable Encauchetado 2x12,Eléctricos,2,Sede Sur - Bodega,2026-07-01,7,43.962,6616.7,0.2912,1047.47,25,2,2
+ELE-TOM02,Tomacorriente Doble Polo Tierra,Eléctricos,2,Sede Sur - Bodega,2026-07-01,7,20.151,13391.5,0.3647,1642.777,40,1,3
+PIN-VIN01,Vinilo Tipo 1 Blanco,Pinturas,1,Sede Norte - Principal,2026-08-01,8,7.923,73642.58,0.3341,2155.944,40,3,3
+PIN-ESM02,Esmalte Sintético Negro,Pinturas,1,Sede Norte - Principal,2026-08-01,8,7.383,65341.6,0.1458,1527.641,15,3,2
+PIN-ROD03,Rodillo Felpa 9 Pulgadas,Pinturas,1,Sede Norte - Principal,2026-08-01,8,44.867,12430.71,0.4151,1851.537,40,1,4
+PIN-BRO04,Brocha Cerda Natural 3 Pulg,Pinturas,1,Sede Norte - Principal,2026-08-01,8,42.776,8977.31,0.441,1591.869,40,1,3
+CON-CEM01,Cemento Gris Uso General,Construcción,1,Sede Norte - Principal,2026-08-01,8,213.103,958.56,0.363,250.71,15,2,2
+CON-EST02,Estuco Plástico Interior,Construcción,1,Sede Norte - Principal,2026-08-01,8,25.788,28328.48,0.3239,2084.911,15,3,3
+CON-PEG03,Pegante Cerámico Blanco,Construcción,1,Sede Norte - Principal,2026-08-01,8,304.592,1606.65,0.3955,456.799,40,2,2
+CON-VAR04,Varilla Corrugada 1/2 Pulg,Construcción,1,Sede Norte - Principal,2026-08-01,8,68.047,6761.39,0.411,1408.695,25,2,1
+PLO-TUB01,Tubo PVC Presión 1/2 Pulg,Plomería,1,Sede Norte - Principal,2026-08-01,8,112.97,3818.66,0.3948,1319.366,40,2,3
+PLO-SOL02,Soldadura Líquida PVC 1/4,Plomería,1,Sede Norte - Principal,2026-08-01,8,21.815,19218.62,0.2517,1624.22,40,1,4
+PLO-GRI03,Grifería Lavaplatos Cromada,Plomería,1,Sede Norte - Principal,2026-08-01,8,2.632,97229.23,0.347,2200.942,40,1,2
+PLO-TEF04,Cinta Teflón Alta Densidad,Plomería,1,Sede Norte - Principal,2026-08-01,8,111.145,3716.8,0.5339,1042.967,40,1,4
+HER-MAR01,Martillo Uña Acero Forjado,Herramientas,1,Sede Norte - Principal,2026-08-01,8,7.932,37458.39,0.3486,1860.524,15,1,3
+HER-DES02,Juego Destornilladores x6,Herramientas,1,Sede Norte - Principal,2026-08-01,8,6.109,48155.69,0.418,2367.774,40,1,2
+ELE-CAB01,Cable Encauchetado 2x12,Eléctricos,1,Sede Norte - Principal,2026-08-01,8,56.347,7885.36,0.3936,1644.966,25,2,2
+ELE-TOM02,Tomacorriente Doble Polo Tierra,Eléctricos,1,Sede Norte - Principal,2026-08-01,8,56.744,11719.43,0.3145,2390.62,15,1,3
+PIN-VIN01,Vinilo Tipo 1 Blanco,Pinturas,2,Sede Sur - Bodega,2026-08-01,8,5.12,62271.97,0.1998,1708.519,25,3,3
+PIN-ESM02,Esmalte Sintético Negro,Pinturas,2,Sede Sur - Bodega,2026-08-01,8,3.891,75958.86,0.2859,1539.758,25,3,2
+PIN-ROD03,Rodillo Felpa 9 Pulgadas,Pinturas,2,Sede Sur - Bodega,2026-08-01,8,21.353,14361.25,0.4579,1719.533,25,1,4
+PIN-BRO04,Brocha Cerda Natural 3 Pulg,Pinturas,2,Sede Sur - Bodega,2026-08-01,8,48.435,7732.76,0.3406,1135.83,25,1,3
+CON-CEM01,Cemento Gris Uso General,Construcción,2,Sede Sur - Bodega,2026-08-01,8,279.226,939.97,0.3276,364.933,15,2,2
+CON-EST02,Estuco Plástico Interior,Construcción,2,Sede Sur - Bodega,2026-08-01,8,19.223,24567.93,0.2039,1834.307,15,3,3
+CON-PEG03,Pegante Cerámico Blanco,Construcción,2,Sede Sur - Bodega,2026-08-01,8,164.366,1547.99,0.387,357.567,25,2,2
+CON-VAR04,Varilla Corrugada 1/2 Pulg,Construcción,2,Sede Sur - Bodega,2026-08-01,8,66.321,5387.87,0.2315,1165.133,25,2,1
+PLO-TUB01,Tubo PVC Presión 1/2 Pulg,Plomería,2,Sede Sur - Bodega,2026-08-01,8,135.527,3202.09,0.2693,1097.353,15,2,3
+PLO-SOL02,Soldadura Líquida PVC 1/4,Plomería,2,Sede Sur - Bodega,2026-08-01,8,12.756,24446.95,0.4095,1782.665,15,1,4
+PLO-GRI03,Grifería Lavaplatos Cromada,Plomería,2,Sede Sur - Bodega,2026-08-01,8,2.361,94565.44,0.362,1600.37,15,1,2
+PLO-TEF04,Cinta Teflón Alta Densidad,Plomería,2,Sede Sur - Bodega,2026-08-01,8,100.742,3316.45,0.4454,810.81,40,1,4
+HER-MAR01,Martillo Uña Acero Forjado,Herramientas,2,Sede Sur - Bodega,2026-08-01,8,3.845,36487.06,0.3561,1931.987,40,1,3
+HER-DES02,Juego Destornilladores x6,Herramientas,2,Sede Sur - Bodega,2026-08-01,8,4.846,40683.03,0.2805,1721.28,40,1,2
+ELE-CAB01,Cable Encauchetado 2x12,Eléctricos,2,Sede Sur - Bodega,2026-08-01,8,54.766,6482.06,0.2869,1128.508,25,2,2
+ELE-TOM02,Tomacorriente Doble Polo Tierra,Eléctricos,2,Sede Sur - Bodega,2026-08-01,8,26.285,14737.96,0.4398,1930.626,40,1,3
+PIN-VIN01,Vinilo Tipo 1 Blanco,Pinturas,1,Sede Norte - Principal,2026-09-01,9,9.37,60083.16,0.2158,2311.021,40,3,3
+PIN-ESM02,Esmalte Sintético Negro,Pinturas,1,Sede Norte - Principal,2026-09-01,9,5.482,67384.11,0.2017,1629.258,15,3,2
+PIN-ROD03,Rodillo Felpa 9 Pulgadas,Pinturas,1,Sede Norte - Principal,2026-09-01,9,43.414,12527.13,0.4233,2004.67,40,1,4
+PIN-BRO04,Brocha Cerda Natural 3 Pulg,Pinturas,1,Sede Norte - Principal,2026-09-01,9,57.706,9042.11,0.4254,1792.093,40,1,3
+CON-CEM01,Cemento Gris Uso General,Construcción,1,Sede Norte - Principal,2026-09-01,9,151.816,755.91,0.1924,178.607,15,2,2
+CON-EST02,Estuco Plástico Interior,Construcción,1,Sede Norte - Principal,2026-09-01,9,36.558,25027.85,0.2304,2469.123,15,3,3
+CON-PEG03,Pegante Cerámico Blanco,Construcción,1,Sede Norte - Principal,2026-09-01,9,405.096,1309.56,0.2634,529.207,40,2,2
+CON-VAR04,Varilla Corrugada 1/2 Pulg,Construcción,1,Sede Norte - Principal,2026-09-01,9,146.758,6024.98,0.3451,1718.648,25,2,1
+PLO-TUB01,Tubo PVC Presión 1/2 Pulg,Plomería,1,Sede Norte - Principal,2026-09-01,9,114.373,3790.63,0.407,1525.396,40,2,3
+PLO-SOL02,Soldadura Líquida PVC 1/4,Plomería,1,Sede Norte - Principal,2026-09-01,9,22.67,23041.78,0.3456,1733.405,40,1,4
+PLO-GRI03,Grifería Lavaplatos Cromada,Plomería,1,Sede Norte - Principal,2026-09-01,9,4.087,102232.8,0.3798,2426.31,40,1,2
+PLO-TEF04,Cinta Teflón Alta Densidad,Plomería,1,Sede Norte - Principal,2026-09-01,9,160.095,3318.38,0.4503,1158.822,40,1,4
+HER-MAR01,Martillo Uña Acero Forjado,Herramientas,1,Sede Norte - Principal,2026-09-01,9,6.856,40305.73,0.4076,2195.592,15,1,3
+HER-DES02,Juego Destornilladores x6,Herramientas,1,Sede Norte - Principal,2026-09-01,9,6.467,41684.53,0.3117,2459.665,40,1,2
+ELE-CAB01,Cable Encauchetado 2x12,Eléctricos,1,Sede Norte - Principal,2026-09-01,9,54.519,6959.29,0.3131,1909.619,25,2,2
+ELE-TOM02,Tomacorriente Doble Polo Tierra,Eléctricos,1,Sede Norte - Principal,2026-09-01,9,21.729,13918.97,0.4029,2453.876,15,1,3
+PIN-VIN01,Vinilo Tipo 1 Blanco,Pinturas,2,Sede Sur - Bodega,2026-09-01,9,3.363,65547.63,0.2464,1908.399,25,3,3
+PIN-ESM02,Esmalte Sintético Negro,Pinturas,2,Sede Sur - Bodega,2026-09-01,9,7.787,73693.16,0.2625,1718.867,25,3,2
+PIN-ROD03,Rodillo Felpa 9 Pulgadas,Pinturas,2,Sede Sur - Bodega,2026-09-01,9,29.021,13493.31,0.4303,1942.18,25,1,4
+PIN-BRO04,Brocha Cerda Natural 3 Pulg,Pinturas,2,Sede Sur - Bodega,2026-09-01,9,34.512,10172.98,0.4949,1183.395,25,1,3
+CON-CEM01,Cemento Gris Uso General,Construcción,2,Sede Sur - Bodega,2026-09-01,9,252.201,815.79,0.2531,296.707,15,2,2
+CON-EST02,Estuco Plástico Interior,Construcción,2,Sede Sur - Bodega,2026-09-01,9,17.065,29443.35,0.3435,1979.084,15,3,3
+CON-PEG03,Pegante Cerámico Blanco,Construcción,2,Sede Sur - Bodega,2026-09-01,9,241.734,1285.52,0.2798,385.201,25,2,2
+CON-VAR04,Varilla Corrugada 1/2 Pulg,Construcción,2,Sede Sur - Bodega,2026-09-01,9,93.53,5204.17,0.2079,1369.812,25,2,1
+PLO-TUB01,Tubo PVC Presión 1/2 Pulg,Plomería,2,Sede Sur - Bodega,2026-09-01,9,103.685,3582.23,0.3422,1301.826,15,2,3
+PLO-SOL02,Soldadura Líquida PVC 1/4,Plomería,2,Sede Sur - Bodega,2026-09-01,9,15.949,22670.64,0.3441,2106.909,15,1,4
+PLO-GRI03,Grifería Lavaplatos Cromada,Plomería,2,Sede Sur - Bodega,2026-09-01,9,3.301,84052.44,0.2558,1740.009,15,1,2
+PLO-TEF04,Cinta Teflón Alta Densidad,Plomería,2,Sede Sur - Bodega,2026-09-01,9,102.386,3223.71,0.4291,885.068,40,1,4
+HER-MAR01,Martillo Uña Acero Forjado,Herramientas,2,Sede Sur - Bodega,2026-09-01,9,6.83,36153.49,0.3273,2230.142,40,1,3
+HER-DES02,Juego Destornilladores x6,Herramientas,2,Sede Sur - Bodega,2026-09-01,9,4.158,39617.79,0.2541,1954.434,40,1,2
+ELE-CAB01,Cable Encauchetado 2x12,Eléctricos,2,Sede Sur - Bodega,2026-09-01,9,62.753,6326.74,0.2702,1212.742,25,2,2
+ELE-TOM02,Tomacorriente Doble Polo Tierra,Eléctricos,2,Sede Sur - Bodega,2026-09-01,9,33.68,13058.17,0.3673,2047.341,40,1,3
+PIN-VIN01,Vinilo Tipo 1 Blanco,Pinturas,1,Sede Norte - Principal,2026-10-01,10,7.087,60583.37,0.1953,2717.651,40,3,3
+PIN-ESM02,Esmalte Sintético Negro,Pinturas,1,Sede Norte - Principal,2026-10-01,10,3.31,87200.64,0.3991,1943.776,15,3,2
+PIN-ROD03,Rodillo Felpa 9 Pulgadas,Pinturas,1,Sede Norte - Principal,2026-10-01,10,33.806,12793.95,0.4244,2292.256,40,1,4
+PIN-BRO04,Brocha Cerda Natural 3 Pulg,Pinturas,1,Sede Norte - Principal,2026-10-01,10,45.137,9051.46,0.4454,1852.387,40,1,3
+CON-CEM01,Cemento Gris Uso General,Construcción,1,Sede Norte - Principal,2026-10-01,10,168.972,890.56,0.2826,198.791,15,2,2
+CON-EST02,Estuco Plástico Interior,Construcción,1,Sede Norte - Principal,2026-10-01,10,42.082,29949.11,0.3405,2636.565,15,3,3
+CON-PEG03,Pegante Cerámico Blanco,Construcción,1,Sede Norte - Principal,2026-10-01,10,311.389,1550.33,0.3889,401.111,40,2,2
+CON-VAR04,Varilla Corrugada 1/2 Pulg,Construcción,1,Sede Norte - Principal,2026-10-01,10,78.246,6236.31,0.3583,1724.89,25,2,1
+PLO-TUB01,Tubo PVC Presión 1/2 Pulg,Plomería,1,Sede Norte - Principal,2026-10-01,10,210.131,3546.4,0.3382,1538.023,40,2,3
+PLO-SOL02,Soldadura Líquida PVC 1/4,Plomería,1,Sede Norte - Principal,2026-10-01,10,17.083,20248.64,0.2897,2106.735,40,1,4
+PLO-GRI03,Grifería Lavaplatos Cromada,Plomería,1,Sede Norte - Principal,2026-10-01,10,3.025,103785.23,0.4007,2840.223,40,1,2
+PLO-TEF04,Cinta Teflón Alta Densidad,Plomería,1,Sede Norte - Principal,2026-10-01,10,162.234,3768.03,0.5365,1123.727,40,1,4
+HER-MAR01,Martillo Uña Acero Forjado,Herramientas,1,Sede Norte - Principal,2026-10-01,10,6.061,39317.07,0.4122,2537.736,15,1,3
+HER-DES02,Juego Destornilladores x6,Herramientas,1,Sede Norte - Principal,2026-10-01,10,4.288,49767.84,0.4148,2577.198,40,1,2
+ELE-CAB01,Cable Encauchetado 2x12,Eléctricos,1,Sede Norte - Principal,2026-10-01,10,76.119,7085.96,0.3172,2080.1,25,2,2
+ELE-TOM02,Tomacorriente Doble Polo Tierra,Eléctricos,1,Sede Norte - Principal,2026-10-01,10,28.468,14923.27,0.4633,2849.147,15,1,3
+PIN-VIN01,Vinilo Tipo 1 Blanco,Pinturas,2,Sede Sur - Bodega,2026-10-01,10,6.279,74475.97,0.3617,2016.036,25,3,3
+PIN-ESM02,Esmalte Sintético Negro,Pinturas,2,Sede Sur - Bodega,2026-10-01,10,5.461,73787.95,0.2873,1813.08,25,3,2
+PIN-ROD03,Rodillo Felpa 9 Pulgadas,Pinturas,2,Sede Sur - Bodega,2026-10-01,10,28.041,14283.54,0.469,2086.159,25,1,4
+PIN-BRO04,Brocha Cerda Natural 3 Pulg,Pinturas,2,Sede Sur - Bodega,2026-10-01,10,41.332,8965.07,0.415,1477.883,25,1,3
+CON-CEM01,Cemento Gris Uso General,Construcción,2,Sede Sur - Bodega,2026-10-01,10,145.78,880.68,0.3017,171.506,15,2,2
+CON-EST02,Estuco Plástico Interior,Construcción,2,Sede Sur - Bodega,2026-10-01,10,18.868,25380.67,0.2237,2049.019,15,3,3
+CON-PEG03,Pegante Cerámico Blanco,Construcción,2,Sede Sur - Bodega,2026-10-01,10,153.079,1420.64,0.3414,484.467,25,2,2
+CON-VAR04,Varilla Corrugada 1/2 Pulg,Construcción,2,Sede Sur - Bodega,2026-10-01,10,88.075,5397.39,0.2331,1529.282,25,2,1
+PLO-TUB01,Tubo PVC Presión 1/2 Pulg,Plomería,2,Sede Sur - Bodega,2026-10-01,10,118.916,3126.26,0.2478,1319.141,15,2,3
+PLO-SOL02,Soldadura Líquida PVC 1/4,Plomería,2,Sede Sur - Bodega,2026-10-01,10,15.238,23287.23,0.3532,2186.96,15,1,4
+PLO-GRI03,Grifería Lavaplatos Cromada,Plomería,2,Sede Sur - Bodega,2026-10-01,10,2.901,81550.22,0.2517,1854.708,15,1,2
+PLO-TEF04,Cinta Teflón Alta Densidad,Plomería,2,Sede Sur - Bodega,2026-10-01,10,77.129,4021.53,0.5412,1000.682,40,1,4
+HER-MAR01,Martillo Uña Acero Forjado,Herramientas,2,Sede Sur - Bodega,2026-10-01,10,4.923,38375.24,0.3732,2386.312,40,1,3
+HER-DES02,Juego Destornilladores x6,Herramientas,2,Sede Sur - Bodega,2026-10-01,10,4.829,39969.02,0.2821,2151.276,40,1,2
+ELE-CAB01,Cable Encauchetado 2x12,Eléctricos,2,Sede Sur - Bodega,2026-10-01,10,40.443,7704.61,0.3636,1452.989,25,2,2
+ELE-TOM02,Tomacorriente Doble Polo Tierra,Eléctricos,2,Sede Sur - Bodega,2026-10-01,10,23.994,12527.24,0.3318,2098.661,40,1,3

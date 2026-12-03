@@ -12,3 +12,14 @@ def get_connection():
 def run_query(query: str, params: dict | None = None):
     conn = get_connection()
     return conn.query(query, params=params, ttl=0)
+
+
+SQL_DATOS_MODELO = "SELECT * FROM v_datos_modelo_a;"
+
+
+def try_run_query(query: str, params: dict | None = None) -> tuple[object | None, str | None]:
+    """Ejecuta una consulta SQL devolviendo (df, error_msg) sin interrumpir la interfaz."""
+    try:
+        return run_query(query, params=params), None
+    except Exception as exc:
+        return None, str(exc)

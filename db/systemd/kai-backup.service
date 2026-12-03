@@ -1,0 +1,7 @@
+[Unit]
+Description=Respaldo cifrado de PostgreSQL KAI hacia la nube
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/m/Projects/KAI
+ExecStart=/usr/bin/env bash /home/m/Projects/KAI/db/respaldo_bd.sh
