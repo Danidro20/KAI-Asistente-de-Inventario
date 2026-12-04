@@ -139,6 +139,7 @@ else:
     pag_terceros = st.Page("views/terceros.py", title="Terceros", icon="🤝")
 
     # Páginas exclusivas de administración ('A')
+    pag_compras = st.Page("views/compras.py", title="Compras", icon="🚚")
     pag_reportes = st.Page("views/reportes.py", title="Reportes y Finanzas", icon="📊")
     pag_personal = st.Page("views/personal.py", title="Personal y Accesos", icon="👥")
     pag_modelo = st.Page("views/modelo_demanda.py", title="Predicción de Demanda", icon="🔮")
@@ -148,7 +149,7 @@ else:
         paginas = {
             "General": [pag_inicio, pag_config],
             "Operación": [pag_inventario, pag_ventas, pag_terceros, pag_catalogos, pag_cierre],
-            "Administración": [pag_reportes, pag_personal, pag_modelo, pag_respaldos],
+            "Administración": [pag_compras, pag_reportes, pag_personal, pag_modelo, pag_respaldos],
         }
     else:
         paginas = {
