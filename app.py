@@ -141,12 +141,14 @@ else:
     # Páginas exclusivas de administración ('A')
     pag_reportes = st.Page("views/reportes.py", title="Reportes y Finanzas", icon="📊")
     pag_personal = st.Page("views/personal.py", title="Personal y Accesos", icon="👥")
+    pag_modelo = st.Page("views/modelo_demanda.py", title="Predicción de Demanda", icon="🔮")
+    pag_respaldos = st.Page("views/respaldos.py", title="Respaldos", icon="☁️")
 
     if st.session_state.nivel_admin == "A":
         paginas = {
             "General": [pag_inicio, pag_config],
             "Operación": [pag_inventario, pag_ventas, pag_terceros, pag_catalogos, pag_cierre],
-            "Administración": [pag_reportes, pag_personal],
+            "Administración": [pag_reportes, pag_personal, pag_modelo, pag_respaldos],
         }
     else:
         paginas = {
