@@ -6,6 +6,7 @@ st.header("🛒 Ventas")
 
 es_admin = st.session_state.get("nivel_admin") == "A"
 id_trabajador_sesion = st.session_state.get("id_persona")
+id_local_sesion = st.session_state.get("id_local")
 
 if "carrito_venta" not in st.session_state:
     st.session_state.carrito_venta = []
@@ -35,7 +36,12 @@ clientes_df = run_query(
             WHEN c.tipo = 'C' THEN 'Consumidor final (mostrador)'
             WHEN c.tipo = 'N' THEN pn.nombre || ' ' || pn.apellido || ' (' || pn.num_identificacion || ')'
             WHEN c.tipo = 'E' THEN pe.razon_social || ' (NIT ' || pe.nit_cliente || ')'
-        END AS etiqueta
+        END AS etiqueta,
+        COALESCE(pn.nombre || ' ' || pn.apellido, pe.razon_social, 'Consumidor final') AS nombre_copia,
+        COALESCE(pn.celular, pn.telefono, pe.telefono, '') AS telefono_copia,
+        COALESCE(pn.num_identificacion, pe.nit_cliente, '222222222222') AS doc_copia,
+        COALESCE(pn.direccion_cliente, pe.direccion_empresarial, '') AS dir_copia,
+        COALESCE(pn.ciudad, pe.ciudad, '') AS ciudad_copia
     FROM cliente c
     LEFT JOIN cliente_persona_n pn ON pn.id_cliente = c.id_cliente
     LEFT JOIN cliente_empresa pe   ON pe.id_cliente = c.id_cliente
@@ -67,38 +73,31 @@ pestanas.append("🚫 Anular Venta")
 tabs = st.tabs(pestanas)
 
 # =====================================================================
-# 1. NUEVA VENTA + CARRITO + CERRAR_VENTA
+# 1. NUEVA VENTA + CARRITO + COMPROBANTE + CERRAR_VENTA
 # =====================================================================
 with tabs[0]:
-    if locales_df.empty or trabajadores_df.empty or presentaciones_df.empty:
+    if not id_trabajador_sesion or not id_local_sesion:
+        st.error("No se detectó el trabajador o el local en la sesión activa.")
+    elif locales_df.empty or trabajadores_df.empty or presentaciones_df.empty:
         st.warning("Faltan locales, trabajadores o presentaciones habilitadas para venta en la base de datos.")
     else:
-        col_cab1, col_cab2, col_cab3 = st.columns(3)
+        local_sel = int(id_local_sesion)
+        trabajador_sel = int(id_trabajador_sesion)
 
+        fila_loc = locales_df.loc[locales_df["id_local"] == local_sel]
+        nombre_local_txt = fila_loc["nombre_local"].iloc[0] if not fila_loc.empty else f"Local {local_sel}"
+
+        fila_trab = trabajadores_df.loc[trabajadores_df["id_persona"] == trabajador_sel]
+        nombre_trab_txt = (
+            fila_trab["nombre_completo"].iloc[0]
+            if not fila_trab.empty
+            else st.session_state.get("user_name", f"ID {trabajador_sel}")
+        )
+
+        col_cab1, col_cab2 = st.columns([2, 3])
         with col_cab1:
-            idx_local = 0
-            if st.session_state.get("id_local") in locales_df["id_local"].values:
-                idx_local = int(locales_df.index[locales_df["id_local"] == st.session_state["id_local"]][0])
-            local_sel = st.selectbox(
-                "Local",
-                options=locales_df["id_local"].tolist(),
-                index=idx_local,
-                format_func=lambda x: locales_df.loc[locales_df["id_local"] == x, "nombre_local"].iloc[0],
-            )
-
+            st.info(f"📍 **Local:** {nombre_local_txt}  \n👤 **Atiende:** {nombre_trab_txt}")
         with col_cab2:
-            idx_trab = 0
-            if id_trabajador_sesion in trabajadores_df["id_persona"].values:
-                idx_trab = int(trabajadores_df.index[trabajadores_df["id_persona"] == id_trabajador_sesion][0])
-            trabajador_sel = st.selectbox(
-                "Atiende (trabajador)",
-                options=trabajadores_df["id_persona"].tolist(),
-                index=idx_trab,
-                format_func=lambda x: trabajadores_df.loc[trabajadores_df["id_persona"] == x, "nombre_completo"].iloc[0],
-                disabled=not es_admin,
-            )
-
-        with col_cab3:
             cliente_sel = st.selectbox(
                 "Cliente",
                 options=clientes_df["id_cliente"].tolist(),
@@ -188,10 +187,45 @@ with tabs[0]:
                     if es_credito:
                         fecha_limite = st.date_input("Fecha límite de pago")
 
+            st.divider()
+            tipo_comprobante = st.radio(
+                "Tipo de comprobante a generar",
+                options=["Documento de venta", "Factura electrónica"],
+                horizontal=True,
+            )
+
+            if tipo_comprobante == "Documento de venta":
+                d1, d2, d3 = st.columns(3)
+                doc_cliente = d1.text_input("Nombre en documento*", value=fila_cli["nombre_copia"])
+                doc_celular = d2.text_input("Celular (opcional)", value=fila_cli["telefono_copia"])
+                doc_enviado = d3.checkbox("Marcar como enviado/entregado", value=False)
+            else:
+                f1, f2, f3 = st.columns(3)
+                fe_id = f1.text_input("Número de factura*", placeholder="Ej. FE-0001")
+                fe_doc = f2.text_input("CC / NIT cliente*", value=fila_cli["doc_copia"])
+                fe_cliente = f3.text_input("Cliente en factura*", value=fila_cli["nombre_copia"])
+
+                f4, f5, f6 = st.columns(3)
+                fe_tel = f4.text_input("Teléfono*", value=fila_cli["telefono_copia"])
+                fe_dir = f5.text_input("Dirección*", value=fila_cli["dir_copia"])
+                fe_ciudad = f6.text_input("Ciudad*", value=fila_cli["ciudad_copia"])
+
+                f7, f8, f9 = st.columns(3)
+                fe_estado = f7.selectbox("Estado DIAN", ["PENDIENTE", "APROBADA", "RECHAZADA"])
+                fe_cufe = f8.text_input("CUFE (obligatorio si está APROBADA)")
+                fe_iva = f9.number_input("Impuestos / IVA ($)", min_value=0.0, value=0.0, step=1000.0)
+                fe_vence = st.date_input("Fecha de vencimiento (opcional)", value=None)
+
             col_acc1, col_acc2 = st.columns([2, 1])
             with col_acc1:
                 if st.button("✅ Registrar y cerrar venta", type="primary", use_container_width=True):
                     try:
+                        if tipo_comprobante == "Factura electrónica":
+                            if not all([fe_id.strip(), fe_doc.strip(), fe_cliente.strip(), fe_tel.strip(), fe_dir.strip(), fe_ciudad.strip()]):
+                                raise ValueError("Completa todos los campos obligatorios (*) de la factura electrónica.")
+                            if fe_estado == "APROBADA" and not fe_cufe.strip():
+                                raise ValueError("Si el estado DIAN es APROBADA, debes ingresar el CUFE.")
+
                         conn = get_connection()
                         with conn.session as session:
                             if es_admin and es_credito:
@@ -204,9 +238,9 @@ with tabs[0]:
                                         """
                                     ),
                                     {
-                                        "loc": int(local_sel),
+                                        "loc": local_sel,
                                         "cli": int(cliente_sel),
-                                        "trab": int(trabajador_sel),
+                                        "trab": trabajador_sel,
                                         "mp": medio_pago,
                                         "flim": fecha_limite,
                                     },
@@ -221,9 +255,9 @@ with tabs[0]:
                                         """
                                     ),
                                     {
-                                        "loc": int(local_sel),
+                                        "loc": local_sel,
                                         "cli": int(cliente_sel),
-                                        "trab": int(trabajador_sel),
+                                        "trab": trabajador_sel,
                                         "mp": medio_pago,
                                     },
                                 )
@@ -245,15 +279,65 @@ with tabs[0]:
                                     },
                                 )
 
-                            total_final = session.execute(
-                                text("SELECT cerrar_venta(:vid, :pts);"),
-                                {"vid": id_venta_nueva, "pts": int(puntos_canje)},
-                            ).scalar_one()
+                            total_final = float(
+                                session.execute(
+                                    text("SELECT cerrar_venta(:vid, :pts);"),
+                                    {"vid": id_venta_nueva, "pts": int(puntos_canje)},
+                                ).scalar_one()
+                            )
+
+                            if tipo_comprobante == "Documento de venta":
+                                session.execute(
+                                    text(
+                                        """
+                                        INSERT INTO documento_de_venta (id_venta, cliente, enviado, total, celular)
+                                        VALUES (:vid, :cli, :env, :tot, :cel);
+                                        """
+                                    ),
+                                    {
+                                        "vid": id_venta_nueva,
+                                        "cli": (doc_cliente.strip() or fila_cli["nombre_copia"]),
+                                        "env": bool(doc_enviado),
+                                        "tot": total_final,
+                                        "cel": doc_celular.strip() or None,
+                                    },
+                                )
+                            else:
+                                session.execute(
+                                    text(
+                                        """
+                                        INSERT INTO factura_electronica (
+                                            id_factura, id_venta, cufe, fecha_generacion, fecha_vencimiento,
+                                            cc_nit_f_e, cliente, telefono, direccion, ciudad,
+                                            estado_dian, impuestos, total_a_pagar
+                                        )
+                                        VALUES (
+                                            :fid, :vid, :cufe, CURRENT_DATE, :fvenc,
+                                            :doc, :cli, :tel, :dir, :ciu,
+                                            :est, :iva, :tot
+                                        );
+                                        """
+                                    ),
+                                    {
+                                        "fid": fe_id.strip(),
+                                        "vid": id_venta_nueva,
+                                        "cufe": fe_cufe.strip() or None,
+                                        "fvenc": fe_vence,
+                                        "doc": fe_doc.strip(),
+                                        "cli": fe_cliente.strip(),
+                                        "tel": fe_tel.strip(),
+                                        "dir": fe_dir.strip(),
+                                        "ciu": fe_ciudad.strip(),
+                                        "est": fe_estado,
+                                        "iva": float(fe_iva),
+                                        "tot": total_final,
+                                    },
+                                )
 
                             session.commit()
 
                         st.session_state.carrito_venta = []
-                        st.success(f"Venta #{id_venta_nueva} cerrada. Total a pagar: ${float(total_final):,.2f}")
+                        st.success(f"Venta #{id_venta_nueva} cerrada con {tipo_comprobante}. Total a pagar: ${total_final:,.2f}")
                         st.rerun()
                     except Exception as e:
                         st.error(f"No se pudo registrar la venta: {e}")
